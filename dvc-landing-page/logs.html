@@ -1,0 +1,42 @@
+<html>
+    <head>
+
+        <!-- Global envs -->
+        <script type="text/javascript" src="configs.js"></script>
+
+        <!-- CSS -->
+        <link rel="stylesheet" type="text/css" href="resources/css/style.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="libs/jquery-timepicker/jquery.timepicker.css"></link>
+        <link rel="stylesheet" type="text/css" href="libs/pikaday/css/pikaday.css"></link>
+
+        <!-- JS Libs -->
+        <!-- JQuery -->
+        <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+        <!-- Pikaday -->
+        <script type="text/javascript" src="libs/pikaday/pikaday.js"></script>
+        <!-- Moment.js -->
+        <script type="text/javascript" src="libs/momentjs/moment.js"></script>
+        <!-- Latest Bootstrap -->
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+        <!-- Time picker -->
+        <script type="text/javascript" src="libs/jquery-timepicker/jquery.timepicker.min.js"></script>
+        <!-- Chart.js -->
+        <script type="text/javascript" src="libs/chartjs/dist/Chart.bundle.min.js"></script>
+    </head>
+    <body>
+        <div>
+            <canvas id="myChart"></canvas>
+        </div>
+        <div> 
+            <input id="lowerBoundTimePicker" type="text" class="time ui-timepicker-input" autocomplete="off">
+            <input id="datepicker" type="text">
+            <input id="upperBoundTimePicker" type="text" class="time ui-timepicker-input" autocomplete="off">
+        </div>
+        <div>
+            <p>Directions: Select a lower and upper time bound, as well as a date.</p>
+            <p>Find areas with low activity and practice then!</p>
+        </div>
+        <script type="text/javascript" src="resources/js/log-chart.js"></script>
+    </body>
+</html>

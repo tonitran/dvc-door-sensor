@@ -1,6 +1,6 @@
 # DVC Door Sensor
 
-This repository contains the full door-status stack for the DVC office:
+This repository is a **monorepo** for the full door-status stack: the backend and frontend live under one tree and one Git history (they are not submodules). Clone this repo once; work in `dvc-embedded/` and `dvc-landing-page/` as normal directories.
 
 - `dvc-embedded/`: backend service that runs on a Raspberry Pi, reads door sensor state, logs history, and exposes REST endpoints.
 - `dvc-landing-page/`: frontend pages served by Apache on the same Pi, showing current door status and historical logs.
